@@ -6,3 +6,5 @@ __pycache__/
 work/
 *.log
 .DS_Store
+
+.git-sha256-backup/
