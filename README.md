@@ -69,7 +69,3 @@ scripts/       eval_runner, load_runner
 tests/         офлайн-проверки контрактов
 reports/       шаблон отчёта и artifacts/
 ```
-
-## Сдача
-
-Репозиторий публикуется в аккаунт [n-emelyanov](https://github.com/n-emelyanov?tab=repositories). Секреты в git не класть.
